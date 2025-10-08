@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tshering Wangmo - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  <div class="color-palette" aria-label="Choose theme colors">
+    <button class="color-swatch" data-theme='{"primary":"#4A148C","primary2":"#6A1B9A","accent":"#FFCA28"}' style="background:#4A148C" title="Purple/Gold"></button>
+    <button class="color-swatch" data-theme='{"primary":"#0ea5e9","primary2":"#0369a1","accent":"#22c55e"}' style="background:#0ea5e9" title="Blue/Green"></button>
+    <button class="color-swatch" data-theme='{"primary":"#b91c1c","primary2":"#dc2626","accent":"#f59e0b"}' style="background:#b91c1c" title="Red/Amber"></button>
+    <button class="color-swatch" data-theme='{"primary":"#16a34a","primary2":"#15803d","accent":"#f472b6"}' style="background:#16a34a" title="Green/Pink"></button>
+  </div>
+  <div class="social-sidebar" aria-label="social links">
+    <a href="#" title="GitHub" aria-label="GitHub">🐙</a>
+    <a href="#" title="LinkedIn" aria-label="LinkedIn">in</a>
+    <a href="#contact" title="Email" aria-label="Email">✉️</a>
+  </div>
+
+  <!-- About Me -->
+  <section id="about">
+    <h1>Hello, I'm Tshering Wangmo</h1>
+    <p><strong>Programme:</strong> B.Ed IT 3rd Year</p>
+    <p class="tagline">“Aspiring ICT Educator and Lifelong Learner”</p>
+
+    <!-- Profile Image -->
+    <img src="image.jpg" alt="Profile picture of Tshering Wangmo" class="profile-img">
+
+    <p>I am a dedicated and enthusiastic student teacher with a strong interest in technology and education. 
+       My passion lies in integrating ICT into teaching and learning to make lessons engaging, interactive, 
+       and meaningful for students. I enjoy exploring new tools, solving problems, and continuously improving 
+       my skills to become a confident educator in the digital age.</p>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Ed Information Technology</strong> – Samtse College of Education, 3rd Year</li>
+      <li><strong>Class XII</strong> – Tashidingkha Higher Secondary School</li>
+    </ul>
+  </section>
+  <div class="modal-backdrop" id="eduModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="eduTitle">
+      <h3 id="eduTitle">Education Details</h3>
+      <p id="eduContent">Details...</p>
+      <button class="modal-close" data-close>Close</button>
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill" data-skill="90" aria-label="HTML CSS JS">
+      <strong>HTML, CSS, JavaScript</strong>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill" data-skill="85" aria-label="Responsive Web Design">
+      <strong>Responsive Web Design</strong>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill" data-skill="80" aria-label="Problem Solving">
+      <strong>Problem Solving</strong>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill" data-skill="88" aria-label="Teamwork & Communication">
+      <strong>Teamwork & Communication</strong>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill" data-skill="75" aria-label="ICT Integration in Education">
+      <strong>ICT Integration in Education</strong>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="filters" role="group" aria-label="Project filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="database">Database</button>
+      <button class="filter-btn" data-filter="pbl">PBL</button>
+    </div>
+    <div class="project-grid">
+      <article class="project-card" data-cat="pbl">
+        <h3>Enhancing Student Engagement with ICT</h3>
+        <p>Action research using Kahoot and Classroom.</p>
+        <div class="project-overlay"><span>View details</span></div>
+      </article>
+      <article class="project-card" data-cat="web">
+        <h3>Personal Portfolio Website</h3>
+        <p>Responsive portfolio built with HTML & CSS.</p>
+        <div class="project-overlay"><span>View details</span></div>
+      </article>
+      <article class="project-card" data-cat="database">
+        <h3>Library Management System (SQL)</h3>
+        <p>Database for books and borrowing records.</p>
+        <div class="project-overlay"><span>View details</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-card">
+      <div class="contact-left">
+        <h3>Let’s Connect</h3>
+        <p>I’m open to collaboration, feedback, or just a friendly hello. Reach out and I’ll get back to you soon!</p>
+        <ul class="contact-info">
+          <li>✉️ <a href="mailto:08230227.sce@rub.edu.bt">08230227.sce@rub.edu.bt</a></li>
+          <li>📍 Samtse College of Education</li>
+        </ul>
+        <div class="contact-social">
+          <a href="#" aria-label="GitHub">🐙</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#projects" aria-label="Projects">⚙️</a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form id="contactForm" novalidate>
+          <div class="input-group">
+            <span class="icon">👤</span>
+            <input type="text" name="name" id="name" required placeholder=" ">
+            <label for="name">Your Name</label>
+          </div>
+          <div class="input-group">
+            <span class="icon">📧</span>
+            <input type="email" name="email" id="email" required placeholder=" ">
+            <label for="email">Your Email</label>
+          </div>
+          <div class="input-group textarea">
+            <span class="icon">💬</span>
+            <textarea name="message" id="message" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="ripple">Send Message</button>
+        </form>
+      </div>
+      <div class="contact-blob" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Tshering Wangmo. All rights reserved.</p>
+    <span class="clock" id="clock"></span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
